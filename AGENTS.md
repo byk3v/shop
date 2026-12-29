@@ -1,5 +1,11 @@
 # AGENTS.md
 
+## Roadmap del proyecto
+
+- Antes de planificar o modificar el proyecto, leer `docs/roadmap.md` y revisar el estado actual de sus objetivos. Usarlo como guía para priorizar el trabajo y señalar discrepancias con el código.
+- En cada commit, actualizar `docs/roadmap.md` en el mismo commit con el estado actual de todos los objetivos afectados, la evidencia y las tareas pendientes. Si el commit no cambia el avance, dejar constancia de la revisión en el registro del roadmap.
+- Distinguir lo implementado de lo verificado. No marcar despliegues o pagos como completados sin evidencia de ejecución; registrar la fecha y el alcance de las verificaciones.
+
 ## Overview
 
 Medusa DTC Starter — a Turborepo workspace monorepo containing a Medusa backend (`@medusajs/medusa` 2.x, Node 22.22+, PostgreSQL 15+) and an optional Next.js storefront.
